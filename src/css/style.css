@@ -366,3 +366,24 @@ footer {
     grid-template-columns: 25% auto 20%;
   }
 }
+
+/* Product discount flag */
+.product-discount {
+  margin: 12px 0;
+}
+
+.discount-flag {
+  display: inline-block;
+  background-color: #c62828;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.product-savings {
+  color: #16833b;
+  font-weight: bold;
+  margin-top: 8px;
+}
